@@ -1,0 +1,10 @@
+cradle:
+  stack:
+    - path: "./src"
+      component: "granule-haskell-example-project:lib"
+
+    - path: "./app/Main.hs"
+      component: "granule-haskell-example-project:exe:granule-haskell-example-project-exe"
+
+    - path: "./test"
+      component: "granule-haskell-example-project:test:granule-haskell-example-project-test"
