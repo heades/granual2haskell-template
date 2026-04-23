@@ -40,7 +40,10 @@ packages:
 # - git: https://github.com/commercialhaskell/stack.git
 #   commit: e7b331f14bcffb8367cd58fbfc8b40ec7642100a
 #
-# extra-deps: []
+extra-deps:
+- Cabal-hooks-3.16
+- Cabal-3.16.1.0
+- Cabal-syntax-3.16.1.0@sha256:526f18d27b7481f1e0fd2cc4b95b8ee0614b8658a246a672831caedf583701ca,7778
 
 # Override default flag values for project packages and extra-deps
 # flags: {}

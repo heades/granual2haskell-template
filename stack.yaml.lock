@@ -3,7 +3,28 @@
 # For more information, please see the documentation at:
 #   https://docs.haskellstack.org/en/stable/topics/lock_files
 
-packages: []
+packages:
+- completed:
+    hackage: Cabal-hooks-3.16@sha256:5793081368a2fda03bafea70eb7b97bc347d84b614f762bd88e58f1cf3f7bbce,1776
+    pantry-tree:
+      sha256: 20e034d87e7a7ff1e9ccef44ab7f6e794f007e84d3e82edbb4a155be3f45f8c3
+      size: 335
+  original:
+    hackage: Cabal-hooks-3.16
+- completed:
+    hackage: Cabal-3.16.1.0@sha256:6d7ee02dc18c7485d597d131356cee25b3b95778746f39b73bca1d2d44b12e11,14028
+    pantry-tree:
+      sha256: f1dccb500fc8ea0a0c27a0ceca13c1b268640fd2179f44c3199341359ec20b0f
+      size: 12139
+  original:
+    hackage: Cabal-3.16.1.0
+- completed:
+    hackage: Cabal-syntax-3.16.1.0@sha256:526f18d27b7481f1e0fd2cc4b95b8ee0614b8658a246a672831caedf583701ca,7778
+    pantry-tree:
+      sha256: 2b76061d5ecfe7da1fc21f8f1903ad7b69a9d4d4a5669c63787120571c3f18c0
+      size: 11238
+  original:
+    hackage: Cabal-syntax-3.16.1.0@sha256:526f18d27b7481f1e0fd2cc4b95b8ee0614b8658a246a672831caedf583701ca,7778
 snapshots:
 - completed:
     sha256: 6406d8039dd538f18fc0d242f01c7066ee386d81ba3c8751b914ac1ae193ec5d
