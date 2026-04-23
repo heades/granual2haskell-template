@@ -15,28 +15,33 @@ extra-source-files:
     README.md
     CHANGELOG.md
 
-custom-setup
-    setup-depends:
-        base        >= 4.20 &&  < 5,
-        Cabal       >= 3.16 &&  <3.17,
-        Cabal-hooks >= 3.14  && < 3.17
-
 source-repository head
   type: git
   location: https://github.com/heades/granule-haskell-example-project
 
+custom-setup
+    setup-depends:
+        base        >=4.20  &&  <5
+       ,Cabal       >=3.16  &&  <3.17
+       ,Cabal-hooks >=3.14  &&  <3.17
+
 library
   exposed-modules:
-      Lib
-  other-modules:
-      Paths_granule_haskell_example_project
+      Granule.Test
+     ,Lib
+  other-modules:      
+     Paths_granule_haskell_example_project
   autogen-modules:
-      Paths_granule_haskell_example_project
+      Granule.Test
+     ,Paths_granule_haskell_example_project
+  
   hs-source-dirs:
       src
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
   build-depends:
-      base >=4.20 && <5
+      base        >=4.20  &&  <5
+     ,Cabal       >=3.16  &&  <3.17
+     ,Cabal-hooks >=3.14  &&  <3.17
   default-language: Haskell2010
 
 executable granule-haskell-example-project-exe
@@ -50,7 +55,7 @@ executable granule-haskell-example-project-exe
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       base >=4.20 && <5
-    , granule-haskell-example-project
+    ,granule-haskell-example-project
   default-language: Haskell2010
 
 test-suite granule-haskell-example-project-test
@@ -65,5 +70,5 @@ test-suite granule-haskell-example-project-test
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       base >=4.20 && <5
-    , granule-haskell-example-project
+    ,granule-haskell-example-project
   default-language: Haskell2010
